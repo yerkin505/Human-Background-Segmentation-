@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset
+dataset/
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+
+# Environment
+.env
+
+# IDE
+.vscode/
