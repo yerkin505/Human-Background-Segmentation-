@@ -32,6 +32,6 @@ deep learning and computer vision techniques.
 
 ## Author
 
-Өтеген Еркін Төреғалиұлы
+Өтеген Еркін Төреғалиұлы,Гаськов Валерий
 Data Science 23A
 Astana International University
